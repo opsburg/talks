@@ -1,0 +1,81 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-30T09:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "nunito": {
+      "family": "Nunito",
+      "href": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+    },
+    "outfit": {
+      "family": "Outfit",
+      "href": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "about",
+    "newera",
+    "risks",
+    "consequences",
+    "fight",
+    "levels",
+    "recipe",
+    "clash",
+    "tower",
+    "topology",
+    "analysis",
+    "business",
+    "k8s",
+    "devops",
+    "infra",
+    "nightly",
+    "invisible",
+    "twostories",
+    "gamified",
+    "links"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Apertura: il tema della serata e chi parla.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Il problema: con l’AI tutti costruiscono, e il vibe coding scappa dalle regole.",
+      "start": "newera"
+    },
+    "s3": {
+      "description": "La risposta: una sola strada per la produzione, con un’isola di controllo e le regole dentro.",
+      "start": "tower"
+    },
+    "s4": {
+      "description": "Opsburg: la torre di controllo diventa una città.",
+      "start": "invisible"
+    },
+    "s5": {
+      "before": null,
+      "description": "Dentro Opsburg: agenti AI, stack e demo.",
+      "seq": 0,
+      "start": null
+    },
+    "s6": {
+      "before": null,
+      "description": "A che punto siamo, cosa portarsi a casa e come seguirci.",
+      "seq": 0,
+      "start": null
+    }
+  },
+  "title": "Una sola strada per la produzione · GDG Milano"
+}
