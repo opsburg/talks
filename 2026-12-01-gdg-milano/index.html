@@ -27,6 +27,8 @@ x-icon svg{display:block;width:100%;height:100%}
 #dati .rise{animation-delay:calc(var(--i)*400ms)}
 /* roadmap: le tappe entrano da sole, una dopo l'altra */
 #roadmap .rise{animation-delay:calc(var(--i)*500ms + 200ms)}
+/* costruire o adottare: prima le due colonne, poi il riquadro */
+#buildbuy .rise{animation-delay:calc(var(--i)*500ms)}
 </style></head><body>
 <div class="reveal"><div class="slides">
 <section id="cover" class="dark" data-transition="fade">
@@ -287,6 +289,35 @@ x-icon svg{display:block;width:100%;height:100%}
 <div class="tw-item fragment" style="position:absolute; left:1180px; top:640px; width:612px;"><svg aria-label="Uno scudo low-poly con una spunta: le best practice applicate" viewBox="0 0 200 170" width="150" height="128" style="width:150px; height:128px; flex-shrink:0;"><ellipse cx="100" cy="160" rx="70" ry="8" fill="#141C26" fill-opacity="0.08"/><polygon points="100.0,14.0 100.0,154.0 46.0,118.0 40.0,36.0" fill="#5C86B3" stroke="#5C86B3" stroke-width="1" stroke-linejoin="round"/><polygon points="100.0,14.0 160.0,36.0 154.0,118.0 100.0,154.0" fill="#2E5A86" stroke="#2E5A86" stroke-width="1" stroke-linejoin="round"/><polygon points="100.0,34.0 100.0,134.0 62.0,108.0 58.0,50.0" fill="#7FA6CF" stroke="#7FA6CF" stroke-width="1" stroke-linejoin="round"/><polygon points="100.0,34.0 142.0,50.0 138.0,108.0 100.0,134.0" fill="#3F6A97" stroke="#3F6A97" stroke-width="1" stroke-linejoin="round"/><polyline points="72,86 94,108 132,62" fill="none" stroke="#FFF6EE" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="col" style="gap:6px; flex:1;"><p class="tt">Assiste gli architetti IT</p><p class="td">Le best practice applicate correttamente, su ogni app.</p></div></div>
 <div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
 <aside class="notes">Ecco la soluzione: un’isola di controllo. Ricordate il cielo di isole dell’inizio? Ogni app è un’isola che galleggia per conto suo, come quelle piccole in alto a destra. Questa invece è l’isola di controllo: un paese con il campanile al centro e le casette intorno. Dal campanile si vede tutto il cielo, e quando serve suona per tutti. Clic per ogni funzione. Uno: vede tutta la topologia applicativa, ogni app, automazione e agente, e come si parlano tra loro. Due: assiste i DevOps nel tenere Kubernetes sempre in salute, con le componenti di piattaforma installate e i pod gestiti in automatico. Tre: assiste le persone di business mentre sviluppano, con l’AI e con i default giusti già dentro. Quattro: assiste gli architetti IT, perché le best practice vengono applicate correttamente su ogni app, non solo su quelle che riescono a revisionare. Nelle prossime slide le vediamo una per una, partendo dagli architetti.</aside>
+</section>
+
+<section id="buildbuy" data-transition="fade" class="alt foot">
+<div class="col" style="gap:28px;">
+<div class="head rise" style="--i:0;">
+<p class="eyebrow">Costruire o adottare</p>
+<h2>Si può costruire in casa. <span class="em">Conviene adottarla.</span></h2>
+</div>
+<div class="row" style="gap:32px; align-items:stretch;">
+<div class="card rise" style="flex:1; gap:16px; padding:32px 40px; --i:1;"><h3 style="font-size:36px; color:var(--steel);">Costruirla in casa</h3>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--fog-surface); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Users" style="width:32px; height:32px; color:var(--steel);"></x-icon></div><p style="font-size:26px; line-height:1.3; color:var(--steel);">Serve un team DevOps dedicato, solo per questo.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--fog-surface); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Clock" style="width:32px; height:32px; color:var(--steel);"></x-icon></div><p style="font-size:26px; line-height:1.3; color:var(--steel);">Mesi di scelte e integrazioni prima di andare in produzione.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--fog-surface); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Settings" style="width:32px; height:32px; color:var(--steel);"></x-icon></div><p style="font-size:26px; line-height:1.3; color:var(--steel);">Ogni aggiornamento e ogni CVE restano a carico vostro.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--fog-surface); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Warning" style="width:32px; height:32px; color:var(--steel);"></x-icon></div><p style="font-size:26px; line-height:1.3; color:var(--steel);">Se una scelta si rivela sbagliata, la scoprite in produzione.</p></div>
+</div>
+<div class="card rise" style="flex:1; gap:16px; padding:32px 40px; border:3px solid var(--ember-light); --i:2;"><h3 style="font-size:36px; color:var(--ember-ink);">Adottarla</h3>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Verified" style="width:32px; height:32px; color:var(--ember-ink);"></x-icon></div><p style="font-size:26px; line-height:1.3;">Un’architettura opinata: le scelte sono già fatte e collaudate.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Lightning" style="width:32px; height:32px; color:var(--ember-ink);"></x-icon></div><p style="font-size:26px; line-height:1.3;">Funziona dal primo giorno, sul vostro cloud e dentro le vostre regole.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Users" style="width:32px; height:32px; color:var(--ember-ink);"></x-icon></div><p style="font-size:26px; line-height:1.3;">Costa molto meno da mantenere: bastano meno persone.</p></div>
+<div class="row" style="gap:20px; align-items:center;"><div style="width:52px; height:52px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Cloud" style="width:32px; height:32px; color:var(--ember-ink);"></x-icon></div><p style="font-size:26px; line-height:1.3;">Si inserisce nell’azienda così com’è, senza rifare tutto.</p></div>
+</div>
+</div>
+<div class="warn rise" style="padding:26px 40px; --i:3;">
+<div class="warn-chip" style="width:80px; height:80px;"><x-icon class="warn-ic" name="Star" style="width:44px; height:44px;"></x-icon></div>
+<h3 class="warn-t" style="font-size:34px;">Progettata da chi lavora sul cloud da più di 10 anni, e ha visto le tecnologie evolversi.</h3>
+</div>
+</div>
+<div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
+<aside class="notes">Una domanda che arriva sempre: ma questa architettura non posso costruirmela in casa? Sì, si può. Ci sono tanti modi di farlo, con un team DevOps vostro. Ma vuol dire un team dedicato, mesi di scelte e integrazioni prima di andare in produzione, e ogni aggiornamento resta a carico vostro per sempre. Se una scelta si rivela sbagliata, lo scoprite in produzione. Adottarla conviene di più: è un’architettura opinata, le scelte sono già fatte e collaudate, funziona dal primo giorno sul vostro cloud, e costa molto meno da mantenere perché bastano meno persone. E l’ha progettata chi lavora sul cloud da più di dieci anni e ha visto le tecnologie cambiare, e sa quali scelte reggono nel tempo.</aside>
 </section>
 
 <section id="topology" data-transition="fade" class="foot">
