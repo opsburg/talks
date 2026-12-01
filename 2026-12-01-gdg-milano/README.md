@@ -34,7 +34,7 @@ Questa copia è allineata alla versione del 30 novembre 2026. Se cambi il deck o
 
 ## Differenze rispetto al deck online
 
-- Le icone (`<x-icon>`) le disegna il viewer di claude.ai: in locale restano dei cerchi vuoti.
+- Le icone (`<x-icon>`) su claude.ai le disegna il viewer. In `index.html` le disegna uno script in fondo al file, con SVG in stile Lucide (mappa `ICONS`). Se rimonti `index.html` tieni quello script, e se una slide usa un nome di icona nuovo aggiungilo alla mappa.
 - Le animazioni che entrano al cambio slide ripartono a ogni slide. Le transizioni tra una slide e l'altra non ci sono.
 
 ## Online
