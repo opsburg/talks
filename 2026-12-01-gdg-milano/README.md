@@ -6,21 +6,25 @@ Sottotitolo: *Vibe coding sì, ma senza scappare dalle regole aziendali.*
 
 ## Aprire il deck
 
-Apri `index.html` nel browser. Serve la connessione solo per i font (Outfit e Nunito da Google Fonts).
+Apri `index.html` nel browser. Il deck gira su [reveal.js](https://revealjs.com) 5.1.0, caricato da cdnjs insieme ai font (Outfit e Nunito da Google Fonts): serve la connessione.
 
 | Tasto | Azione |
 |---|---|
 | → · Spazio · Invio · clic | avanti (prima i clic della slide, poi la slide successiva) |
 | ← · Backspace | indietro |
-| N | mostra o nasconde le note del relatore |
+| S | apre la presenter view: slide corrente, anteprima della successiva, timer e note del relatore |
 | F | schermo intero |
+| O · Esc | panoramica di tutte le slide |
+| B | schermo nero (pausa) |
 | Home | torna alla prima slide |
 
-Per aprire direttamente una slide aggiungi il numero in fondo all'indirizzo: `index.html#7`.
+Con due schermi: apri il deck, premi S, sposta la presenter view sul tuo schermo e metti il deck a schermo intero sul proiettore. Le due finestre restano sincronizzate.
+
+Per aprire direttamente una slide aggiungi il numero in fondo all'indirizzo: `index.html#/7`.
 
 ## Cosa c'è
 
-- `slides/*.html`: una slide per file, con le note del relatore nel tag `<aside>`.
+- `slides/*.html`: una slide per file, con le note del relatore nel tag `<aside>` (in `index.html` diventa `<aside class="notes">`, il formato di reveal.js).
 - `deck.json`: ordine delle slide e sezioni.
 - `deck.css`: stile comune (colori, tipografia, animazioni).
 - `assets/`: foto, logo e QR usati dalle slide.
@@ -35,7 +39,7 @@ Questa copia è allineata alla versione del 30 novembre 2026. Se cambi il deck o
 ## Differenze rispetto al deck online
 
 - Le icone (`<x-icon>`) su claude.ai le disegna il viewer. In `index.html` le disegna uno script in fondo al file, con SVG in stile Lucide (mappa `ICONS`). Se rimonti `index.html` tieni quello script, e se una slide usa un nome di icona nuovo aggiungilo alla mappa.
-- Le animazioni che entrano al cambio slide ripartono a ogni slide. Le transizioni tra una slide e l'altra non ci sono.
+- Le modifiche fatte dopo il 30 novembre (slide "Chi sono", firma in piè di pagina, animazioni delle slide 5 e 7, zoom della copertina) sono solo in `index.html`, non in `slides/`.
 
 ## Online
 
