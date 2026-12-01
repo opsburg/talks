@@ -39,7 +39,7 @@ Questa copia è allineata alla versione del 30 novembre 2026. Se cambi il deck o
 ## Differenze rispetto al deck online
 
 - Le icone (`<x-icon>`) su claude.ai le disegna il viewer. In `index.html` le disegna uno script in fondo al file, con SVG in stile Lucide (mappa `ICONS`). Se rimonti `index.html` tieni quello script, e se una slide usa un nome di icona nuovo aggiungilo alla mappa.
-- Le modifiche fatte dopo il 30 novembre sono solo in `index.html`, non in `slides/`: le due slide sui numeri della shadow AI dopo la copertina (`partenza` e `numeri`), la slide sui dati e le normative (`dati`), la slide "costruire o adottare" dopo l'isola di controllo (`buildbuy`), la roadmap prima della chiusura (`roadmap`), la slide "Chi sono", le due pillole GDG separate in copertina, la firma in piè di pagina, le animazioni automatiche dell'iceberg e della slide dei cubi, lo zoom della copertina.
+- Le modifiche fatte dopo il 30 novembre sono solo in `index.html`, non in `slides/`: le due slide sui numeri della shadow AI dopo la copertina (`partenza` e `numeri`), la slide sui dati e le normative (`dati`), la slide "costruire o adottare" dopo l'isola di controllo (`buildbuy`), la roadmap prima della chiusura (`roadmap`), la slide "Chi sono", le due pillole GDG separate in copertina, i ruoli per ogni azienda in "Chi sono", la slide Kubernetes con tre esempi di componenti iniettate, e senza le slide `infra` (GitOps) e `gamified`, la firma in piè di pagina, le animazioni automatiche dell'iceberg e della slide dei cubi, lo zoom della copertina.
 
 ## Online
 
