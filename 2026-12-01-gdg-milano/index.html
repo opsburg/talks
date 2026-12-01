@@ -21,6 +21,8 @@ x-icon svg{display:block;width:100%;height:100%}
 #levels .card.rise,#levels .warn.rise{animation-delay:calc(var(--i)*600ms + 400ms)}
 /* slide 3: le card dei numeri entrano da sole, una dopo l'altra */
 #numeri .card.rise{animation-delay:calc(var(--i)*600ms + 300ms)}
+/* slide 2: prima il 49%, poi i dati a destra, poi la conclusione */
+#partenza .rise{animation-delay:calc(var(--i)*500ms)}
 </style></head><body>
 <div class="reveal"><div class="slides">
 <section id="cover" class="dark" data-transition="fade">
@@ -48,12 +50,21 @@ x-icon svg{display:block;width:100%;height:100%}
 <div class="head rise" style="--i:0;">
 <p class="eyebrow">Il punto di partenza</p>
 </div>
-<p class="rise" style="font-family:'Outfit', Arial, sans-serif; font-size:280px; font-weight:600; line-height:1; letter-spacing:-0.03em; color:var(--ember-ink); margin-top:24px; --i:1;">49%</p>
-<p class="rise" style="font-family:'Outfit', Arial, sans-serif; font-size:52px; font-weight:600; line-height:1.25; max-width:1500px; margin-top:40px; --i:2;">dei lavoratori ammette di usare strumenti AI non approvati dall’azienda, spesso in versione gratuita e con dati aziendali.</p>
-<p class="muted rise" style="font-size:36px; margin-top:36px; --i:3;">L’AI è già dentro l’azienda. La vera domanda è chi la sta governando.</p>
-<p class="muted rise" style="font-size:22px; margin-top:auto; --i:4;">Fonte: BlackFog, sondaggio su 2.000 dipendenti di aziende con oltre 500 addetti (UK e USA), gennaio 2026.</p>
+<div class="row" style="gap:72px; align-items:center; margin-top:40px;">
+<div class="col rise" style="width:720px; flex-shrink:0; gap:28px; --i:1;">
+<p style="font-family:'Outfit', Arial, sans-serif; font-size:240px; font-weight:600; line-height:0.95; letter-spacing:-0.03em; color:var(--ember-ink);">49%</p>
+<p style="font-family:'Outfit', Arial, sans-serif; font-size:44px; font-weight:600; line-height:1.25;">dei lavoratori ammette di usare strumenti AI non approvati dall’azienda, spesso in versione gratuita e con dati aziendali.</p>
+</div>
+<div class="col" style="flex:1; gap:20px;">
+<div class="card rise" style="--i:2; flex-direction:row; align-items:center; gap:32px; padding:28px 36px; "><p class="big" style="font-size:80px; width:190px; flex-shrink:0;">86%</p><p class="txt" style="color:var(--navy); font-size:28px; line-height:1.35;">usa strumenti AI almeno una volta a settimana per lavoro.</p></div>
+<div class="card rise" style="--i:3; flex-direction:row; align-items:center; gap:32px; padding:28px 36px; border:3px solid var(--ember-light);"><p class="big" style="font-size:80px; width:190px; flex-shrink:0;">51%</p><p class="txt" style="color:var(--navy); font-size:28px; line-height:1.35;">ha collegato strumenti AI ad altri sistemi o app di lavoro, senza approvazione né controllo dell’IT.</p></div>
+<div class="card rise" style="--i:4; flex-direction:row; align-items:center; gap:32px; padding:28px 36px; "><p class="big" style="font-size:80px; width:190px; flex-shrink:0;">33%</p><p class="txt" style="color:var(--navy); font-size:28px; line-height:1.35;">ha condiviso ricerche o dataset su strumenti AI non approvati. Il 27% dati dei dipendenti, il 23% bilanci o dati di vendita.</p></div>
+</div>
+</div>
+<p class="lead rise" style="font-size:40px; margin-top:48px; white-space:nowrap; --i:5;">Collegano, automatizzano, spostano dati: <span class="em">stanno creando software senza rendersene conto.</span></p>
+<p class="muted rise" style="font-size:20px; margin-top:auto; --i:6;">Fonte: BlackFog e Sapio Research, sondaggio su 2.000 dipendenti di aziende con oltre 500 addetti (UK e USA), novembre 2025, pubblicato a gennaio 2026.</p>
 <div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
-<aside class="notes">Partiamo da un numero. Quasi un lavoratore su due ammette di usare strumenti AI che l’azienda non ha approvato, spesso nella versione gratuita e con dentro dati aziendali. Lo dice un sondaggio di BlackFog di gennaio 2026, su duemila dipendenti di aziende grandi, in UK e USA. Quindi l’AI è già dentro l’azienda: la domanda non è se farla entrare, ma chi la sta governando.</aside>
+<aside class="notes">Partiamo da un numero. Quasi un lavoratore su due ammette di usare strumenti AI che l’azienda non ha approvato, spesso nella versione gratuita e con dentro dati aziendali. Ma il punto non è lo strumento. L’86% usa l’AI ogni settimana. Uno su due ha collegato questi strumenti ad altri sistemi di lavoro, senza che l’IT lo sapesse. Un terzo ci ha caricato ricerche e dataset, uno su quattro dati dei dipendenti, quasi uno su quattro bilanci e dati di vendita. Collegare sistemi, automatizzare, spostare dati: questo è software. Le persone stanno creando software senza rendersene conto, e senza nessuno che lo governi. Fonte: sondaggio BlackFog su duemila dipendenti di aziende grandi, in UK e USA.</aside>
 </section>
 
 <section id="numeri" data-transition="fade" class="foot">
