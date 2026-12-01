@@ -16,6 +16,7 @@ Apri `index.html` nel browser. Il deck gira su [reveal.js](https://revealjs.com)
 | F | schermo intero |
 | O · Esc | panoramica di tutte le slide |
 | B | schermo nero (pausa) |
+| M | in copertina, attiva o spegne l’audio del reel (anche con un clic sul pulsante nel video) |
 | Home | torna alla prima slide |
 
 Con due schermi: apri il deck, premi S, sposta la presenter view sul tuo schermo e metti il deck a schermo intero sul proiettore. Le due finestre restano sincronizzate.
