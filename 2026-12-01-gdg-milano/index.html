@@ -23,6 +23,8 @@ x-icon svg{display:block;width:100%;height:100%}
 #numeri .card.rise{animation-delay:calc(var(--i)*600ms + 300ms)}
 /* slide 2: prima il 49%, poi i dati a destra, poi la conclusione */
 #partenza .rise{animation-delay:calc(var(--i)*500ms)}
+/* slide dati: prima le normative, poi il riquadro */
+#dati .rise{animation-delay:calc(var(--i)*400ms)}
 </style></head><body>
 <div class="reveal"><div class="slides">
 <section id="cover" class="dark" data-transition="fade">
@@ -154,6 +156,30 @@ x-icon svg{display:block;width:100%;height:100%}
 </div>
 <div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
 <aside class="notes">Clic per ogni punto. Ecco cosa succede oggi in tante aziende, e scommetto che lo avete visto anche voi. Uno: la quantità. Ogni ufficio ha i suoi micro software, fogli con le macro, script, piccole app fatte con l’AI. Sono molti più di quanti pensiamo, e ne nasce uno nuovo ogni settimana. Domanda alla sala: quanti ne avete in azienda? Nessuno lo sa, ed è proprio questo il punto. Due: il software si passa via email o su chiavetta; dopo due settimane girano cinque copie diverse e nessuno sa qual è quella giusta. Tre: l’AI aiuta tantissimo a costruire questi software, ma risponde solo a quello che le chiedi. Chi non è tecnico chiede che funzioni, cioè i requisiti di business. Nessuno le chiede dove finiscono i dati, chi può accedere, come si fa il backup o come si aggiorna. E l’AI non ci pensa da sola. Ultimo clic, il grande avviso: attenzione, una parte di questi tool, software e agenti sta diventando strutturale e critica. Ci girano processi veri, a volte dati dei clienti, e se domani si fermano si ferma un pezzo di azienda. Non sono più giocattoli.</aside>
+</section>
+
+<section id="dati" data-transition="fade" class="alt foot">
+<div class="col" style="gap:28px;">
+<div class="head rise" style="--i:0;">
+<p class="eyebrow">I dati</p>
+<h2>I dati sono preziosi, e tra le cose più regolamentate</h2>
+</div>
+<div class="row" style="gap:20px; align-items:stretch;">
+<div class="card rise" style="flex:1; gap:10px; padding:24px 28px; --i:1;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1; color:var(--ember-ink);">GDPR</p><p class="txt" style="font-size:22px; line-height:1.35;">Dati personali: chi li tratta, dove e con quali garanzie.</p></div>
+<div class="card rise" style="flex:1; gap:10px; padding:24px 28px; --i:2;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1; color:var(--ember-ink);">AI Act</p><p class="txt" style="font-size:22px; line-height:1.35;">AI classificata per rischio, obblighi anche per chi la usa.</p></div>
+<div class="card rise" style="flex:1; gap:10px; padding:24px 28px; --i:3;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1; color:var(--ember-ink);">DORA</p><p class="txt" style="font-size:22px; line-height:1.35;">Resilienza digitale della finanza, compresi i fornitori ICT.</p></div>
+<div class="card rise" style="flex:1; gap:10px; padding:24px 28px; --i:4;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1; color:var(--ember-ink);">NIS2</p><p class="txt" style="font-size:22px; line-height:1.35;">Sicurezza di reti e sistemi nei settori essenziali.</p></div>
+</div>
+<h3 class="rise" style="font-size:38px; color:var(--ember-ink); margin-top:8px; --i:5;">Eppure i vibe coder li appoggiano spesso su piattaforme gratuite, fuori da ogni regola:</h3>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:20px 24px;">
+<div class="card rise" style="flex-direction:row; align-items:center; gap:24px; padding:22px 28px;  --i:6;"><div style="width:72px; height:72px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Lightning" style="width:40px; height:40px; color:var(--ember-ink);"></x-icon></div><div class="col" style="gap:4px;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.15;">Nessun disaster recovery</p><p class="txt" style="font-size:22px; line-height:1.35;">Se la piattaforma perde i dati, sono persi.</p></div></div>
+<div class="card rise" style="flex-direction:row; align-items:center; gap:24px; padding:22px 28px;  --i:7;"><div style="width:72px; height:72px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Cloud" style="width:40px; height:40px; color:var(--ember-ink);"></x-icon></div><div class="col" style="gap:4px;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.15;">Non è chiaro dove finiscono</p><p class="txt" style="font-size:22px; line-height:1.35;">Server, paese, copie: nessuno lo sa davvero.</p></div></div>
+<div class="card rise" style="flex-direction:row; align-items:center; gap:24px; padding:22px 28px;  --i:8;"><div style="width:72px; height:72px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Users" style="width:40px; height:40px; color:var(--ember-ink);"></x-icon></div><div class="col" style="gap:4px;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.15;">Non è chiaro chi può accedervi</p><p class="txt" style="font-size:22px; line-height:1.35;">Account personali, link condivisi, nessun controllo degli accessi.</p></div></div>
+<div class="card rise" style="flex-direction:row; align-items:center; gap:24px; padding:22px 28px; border:3px solid var(--ember-light); --i:9;"><div style="width:72px; height:72px; border-radius:50%; background:var(--ember-tint); display:flex; align-items:center; justify-content:center; flex-shrink:0;"><x-icon name="Key" style="width:40px; height:40px; color:var(--ember-ink);"></x-icon></div><div class="col" style="gap:4px;"><p style="font-family:'Outfit', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.15;">Credenziali di admin nell’app</p><p class="txt" style="font-size:22px; line-height:1.35;">Chi le trova prende il controllo del database o del bucket.</p></div></div>
+</div>
+</div>
+<div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
+<aside class="notes">Parliamo di dati, perché è qui che il problema diventa serio. I dati sono la cosa più preziosa che un’azienda ha, e anche una delle più regolamentate. C’è il GDPR per i dati personali. C’è l’AI Act, che classifica i sistemi di AI per rischio e mette obblighi anche su chi li usa, non solo su chi li sviluppa. Nel mondo finanziario c’è DORA, che chiede resilienza digitale e controllo sui fornitori ICT. E c’è NIS2 per la sicurezza dei settori essenziali. Eppure, quando qualcuno si costruisce un’app da solo, i dati finiscono spesso su piattaforme gratuite, fuori da tutte queste regole. Non c’è disaster recovery: se la piattaforma perde i dati, sono persi. Non è chiaro dove finiscono, e non è chiaro chi può accedervi. E molte volte l’app è collegata al database con le credenziali di amministratore: chi le trova, nel codice o nel browser, prende il controllo di tutto il database o del bucket.</aside>
 </section>
 
 <section id="consequences" data-transition="fade" class="alt foot">
