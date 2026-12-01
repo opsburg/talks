@@ -15,11 +15,10 @@ x-icon{display:inline-block}
 x-icon svg{display:block;width:100%;height:100%}
 #notes{position:fixed;left:0;right:0;bottom:0;max-height:38vh;overflow:auto;background:rgba(14,21,32,.94);color:#E4ECF4;font:18px/1.5 Nunito,Arial,sans-serif;padding:16px 24px;display:none;z-index:10}
 #notes.on{display:block}
-#hud{position:fixed;right:12px;bottom:8px;color:#7A9AB8;font:13px Outfit,Arial,sans-serif;z-index:11}
 </style></head><body>
 <div id="stage">
 <section id="cover" class="dark" data-transition="fade">
-<img class="drift" src="assets/opsburg-citta.jpg" alt="Opsburg, una città steampunk con la torre dell’orologio sospesa sulle nuvole di notte" style="position:absolute; left:960px; top:0; width:960px; height:1080px; object-fit:cover;">
+<img class="drift" src="assets/opsburg-citta.jpg" alt="Opsburg, una città steampunk con la torre dell’orologio sospesa sulle nuvole di notte" style="position:absolute; left:960px; top:0; width:960px; height:1080px; object-fit:cover; transform-origin:left center;">
 <div style="position:absolute; left:960px; top:0; width:360px; height:1080px; background:linear-gradient(90deg, #0E1520 0%, rgba(14,21,32,0) 100%);"></div>
 <div class="col" style="width:880px; height:824px; justify-content:space-between;">
 <div class="row rise" style="align-items:center; gap:16px; flex-wrap:wrap; --i:0;">
@@ -389,7 +388,7 @@ x-icon svg{display:block;width:100%;height:100%}
 </section>
 
 </div>
-<div id="notes"></div><div id="hud"></div>
+<div id="notes"></div>
 <script>
 // Icone in stile Lucide (ISC): su claude.ai <x-icon> lo disegna il viewer, qui lo disegniamo noi.
 const ICONS={
@@ -422,8 +421,7 @@ const groups=s=>{const f=[...s.querySelectorAll('.fragment')];const keys=[];let 
 function render(){step=Math.min(step,groups(slides[i]).length);slides.forEach((s,n)=>s.classList.toggle('active',n===i));
   const s=slides[i], keys=groups(s);
   s.querySelectorAll('.fragment').forEach(e=>e.classList.toggle('visible',keys.indexOf(e.dataset.fragmentIndex)<step));
-  const a=s.querySelector('aside');document.getElementById('notes').textContent=a?a.textContent:'';
-  document.getElementById('hud').textContent=(i+1)+' / '+slides.length;}
+  const a=s.querySelector('aside');document.getElementById('notes').textContent=a?a.textContent:'';}
 function next(){const k=groups(slides[i]);if(step<k.length){step++;}else if(i<slides.length-1){i++;step=0;}render();}
 function prev(){if(step>0){step--;}else if(i>0){i--;step=groups(slides[i]).length;}render();}
 function fit(){const sc=Math.min(innerWidth/1920,innerHeight/1080);document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+sc+')';}
