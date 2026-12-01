@@ -25,6 +25,8 @@ x-icon svg{display:block;width:100%;height:100%}
 #partenza .rise{animation-delay:calc(var(--i)*500ms)}
 /* slide dati: prima le normative, poi il riquadro */
 #dati .rise{animation-delay:calc(var(--i)*400ms)}
+/* roadmap: le tappe entrano da sole, una dopo l'altra */
+#roadmap .rise{animation-delay:calc(var(--i)*500ms + 200ms)}
 </style></head><body>
 <div class="reveal"><div class="slides">
 <section id="cover" class="dark" data-transition="fade">
@@ -32,7 +34,8 @@ x-icon svg{display:block;width:100%;height:100%}
 <div style="position:absolute; left:960px; top:0; width:360px; height:1080px; background:linear-gradient(90deg, #0E1520 0%, rgba(14,21,32,0) 100%);"></div>
 <div class="col" style="width:880px; height:824px; justify-content:space-between;">
 <div class="row rise" style="align-items:center; gap:16px; flex-wrap:wrap; --i:0;">
-<p class="pill">GDG Cloud Milano × GDG Milano</p>
+<p class="pill">GDG Cloud Milano</p>
+<p class="pill">GDG Milano</p>
 <p class="pill">1 dicembre 2026</p>
 </div>
 <div class="col rise" style="gap:32px; --i:1;">
@@ -440,6 +443,32 @@ x-icon svg{display:block;width:100%;height:100%}
 </div>
 <div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
 <aside class="notes">Cosa vuol dire gamified DevOps. Gestire Kubernetes e il cloud diventa curare una città. Clic per ogni vantaggio. Uno: il lavoro diventa visibile, perché ogni edificio è un servizio vero e lo stato del cloud si vede a colpo d’occhio. Due: tutti sanno cosa fare, perché una tempesta è un incidente vero e arriva con la sua missione, che dice come risolverlo. Tre: il team si sente coinvolto, perché chi tiene in piedi la città si vede e ogni riparazione ha un nome. Quattro: la gamificazione favorisce l’onboarding e la formazione delle nuove risorse. Chi arriva nel team impara esplorando la città e capisce com’è fatta l’infrastruttura giocando, invece di leggere un wiki di cento pagine.</aside>
+</section>
+
+<section id="roadmap" data-transition="fade" class="foot">
+<div class="head rise" style="--i:0;">
+<p class="eyebrow">Roadmap</p>
+<h2>Le prossime tappe di Opsburg</h2>
+</div>
+<div style="position:relative; margin-top:150px;">
+<div style="position:absolute; left:18px; right:510px; top:16px; height:4px; border-radius:2px; background:var(--ember-tint); transform-origin:left center; animation:grow 1200ms cubic-bezier(0.2, 0, 0, 1) 300ms both;"></div>
+<div class="row" style="gap:40px; position:relative;">
+<div class="col rise" style="flex:1; gap:36px; align-items:flex-start; --i:1;">
+<div style="width:36px; height:36px; border-radius:50%; box-sizing:border-box; background:#FFFFFF; border:6px solid var(--ember);"></div>
+<div class="card" style="align-self:stretch; flex:1; gap:14px; "><p class="eyebrow" style="font-size:24px;">Gennaio 2027</p><h3 style="font-size:44px;">Prima beta pubblica</h3><p class="txt">Self-hosted, per family &amp; friends: la installi sul tuo cluster.</p></div>
+</div>
+<div class="col rise" style="flex:1; gap:36px; align-items:flex-start; --i:2;">
+<div style="width:36px; height:36px; border-radius:50%; box-sizing:border-box; background:#FFFFFF; border:6px solid var(--ember);"></div>
+<div class="card" style="align-self:stretch; flex:1; gap:14px; "><p class="eyebrow" style="font-size:24px;">Febbraio 2027</p><h3 style="font-size:44px;">Prima versione SaaS</h3><p class="txt">La stessa esperienza senza installare niente, sempre per family &amp; friends.</p></div>
+</div>
+<div class="col rise" style="flex:1; gap:36px; align-items:flex-start; --i:3;">
+<div style="width:36px; height:36px; border-radius:50%; box-sizing:border-box; background:var(--ember); box-shadow:0 0 0 10px var(--ember-tint);"></div>
+<div class="card" style="align-self:stretch; flex:1; gap:14px; border:3px solid var(--ember-light);"><p class="eyebrow" style="font-size:24px;">Marzo 2027</p><h3 style="font-size:44px;">Apertura al pubblico</h3><p class="txt">Consolidamento con quello che impariamo, poi aperto a tutti.</p></div>
+</div>
+</div>
+</div>
+<div class="footer"><p>Lorenzo De Francesco</p><div class="pg"></div></div>
+<aside class="notes">Dove stiamo andando. A gennaio 2027 esce la prima beta pubblica, self-hosted, per family and friends: chi vuole la installa sul proprio cluster e ci aiuta a trovare quello che non va. A febbraio arriva la prima versione SaaS, sempre per family and friends, senza dover installare niente. A marzo consolidiamo con quello che abbiamo imparato e apriamo al pubblico. Se volete essere tra i primi, vi dico subito dove seguirci.</aside>
 </section>
 
 <section id="links" data-transition="fade" class="foot">
