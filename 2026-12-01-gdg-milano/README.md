@@ -39,7 +39,7 @@ Questa copia è allineata alla versione del 30 novembre 2026. Se cambi il deck o
 ## Differenze rispetto al deck online
 
 - Le icone (`<x-icon>`) su claude.ai le disegna il viewer. In `index.html` le disegna uno script in fondo al file, con SVG in stile Lucide (mappa `ICONS`). Se rimonti `index.html` tieni quello script, e se una slide usa un nome di icona nuovo aggiungilo alla mappa.
-- Le modifiche fatte dopo il 30 novembre (slide "Chi sono", firma in piè di pagina, animazioni delle slide 5 e 7, zoom della copertina) sono solo in `index.html`, non in `slides/`.
+- Le modifiche fatte dopo il 30 novembre sono solo in `index.html`, non in `slides/`: le due slide sui numeri della shadow AI dopo la copertina (`partenza` e `numeri`), la slide "Chi sono", la firma in piè di pagina, le animazioni automatiche dell'iceberg e della slide dei cubi, lo zoom della copertina.
 
 ## Online
 
