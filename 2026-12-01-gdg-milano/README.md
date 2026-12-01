@@ -37,6 +37,8 @@ Questa copia è allineata alla versione del 30 novembre 2026. Se cambi il deck o
 - Le icone (`<x-icon>`) le disegna il viewer di claude.ai: in locale restano dei cerchi vuoti.
 - Le animazioni che entrano al cambio slide ripartono a ogni slide. Le transizioni tra una slide e l'altra non ci sono.
 
-## Prima di pubblicare il repo
+## Online
 
-Il deck contiene dati personali: ritratto, QR del profilo LinkedIn, loghi delle aziende per cui ho lavorato. Tienilo privato oppure togli `assets/lorenzo-ritratto.jpg`, `assets/qr-linkedin.svg` e la slide `about` prima di renderlo pubblico.
+Il deck è pubblicato con GitHub Pages: https://opsburg.dev/talks/2026-12-01-gdg-milano/
+
+Ogni push su `main` aggiorna la versione online. Il repo è pubblico, note del relatore comprese.
